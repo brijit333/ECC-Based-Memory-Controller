@@ -94,6 +94,8 @@ Expected result:
 ## 8. Simulation Results
 
 Simulation was performed using Xilinx Vivado.
+<img width="1571" height="701" alt="image" src="https://github.com/user-attachments/assets/084cfe51-8041-45f6-babe-a2f5634668f3" />
+
 
 The following signals were verified:
 - Input data
